@@ -1,0 +1,10 @@
+input.csv
+out_serial/
+out_parallel/
+out_p*/
+__pycache__/
+*.png
+*.txt
+results.csv
+n.txt
+*.zip
